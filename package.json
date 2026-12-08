@@ -1,0 +1,12 @@
+{
+  "name": "biome-nul-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gen": "node gen.mjs",
+    "repro": "node gen.mjs && biome lint --reporter=rdjson x.json > out.json; node count.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.6"
+  }
+}
